@@ -1,0 +1,1 @@
+import{_ as e}from"./_plugin-vue_export-helper-0.0.0-dataease.js";import{f as t,O as _}from"./vue-0.0.0-dataease.js";const o={},s={class:"not-support"};function c(a,r){return t(),_("div",s,"仪表板未开启移动端，无法在移动端展示")}const f=e(o,[["render",c],["__scopeId","data-v-7c50fd1f"]]);export{f as default};

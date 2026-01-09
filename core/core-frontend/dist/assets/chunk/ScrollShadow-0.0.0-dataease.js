@@ -1,0 +1,1 @@
+import{_ as e}from"./_plugin-vue_export-helper-0.0.0-dataease.js";import{f as o,O as t}from"./vue-0.0.0-dataease.js";const _={},c={class:"scroll-shadow-content"};function s(n,r){return o(),t("div",c,"tet")}const f=e(_,[["render",s],["__scopeId","data-v-0ffde1fb"]]);export{f as default};

@@ -1,0 +1,24 @@
+spring:
+  datasource:
+#    url: jdbc:mysql://123.57.152.118:3306/dataease?autoReconnect=false&useUnicode=true&characterEncoding=UTF-8&characterSetResults=UTF-8&zeroDateTimeBehavior=convertToNull&useSSL=false&allowPublicKeyRetrieval=true
+    url: jdbc:mysql://192.168.17.13:3306/dataease?autoReconnect=false&useUnicode=true&characterEncoding=UTF-8&characterSetResults=UTF-8&zeroDateTimeBehavior=convertToNull&useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: Zhy778899
+  messages:
+    basename: i18n/lic,i18n/core,i18n/permissions,i18n/xpack,i18n/sync
+  flyway:
+    enabled: true
+    table: de_standalone_version
+    validate-on-migrate: false
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+    out-of-order: true
+mybatis-plus:
+  mapper-locations: classpath:mybatis/*.xml
+  #原生配置
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl #开启sql日志
+dataease:
+  default-pwd: DataEase@123456
+  path:
+    substitule: substitule.json
